@@ -1,3 +1,5 @@
+![Calibrae Hummingbird Logo](https://steemitimages.com/DQmSYuMLzZgtLvdQimm5dGaWQfsLxk13x7zMGk36CjVxy6o/calibrae_text.png)
+
 # Calibrae 
  #### The Decentralised Distributed Social Network
 
