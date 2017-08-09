@@ -116,7 +116,7 @@ Over time this patterning will slow down the rate at which accounts can grow fro
 
 #### Mute and Follow Modulates Influence
 
-When a user mutes or follows another user, it creates a temporary boost or reduction in the reputation of the other account, by adding their reputation to the reputation of the other account, by a formula that increases the effect the more users do this.
+When a user mutes or follows another user, it creates a temporary boost or reduction in the reputation of the other account, by adding their reputation to the reputation of the other account, by a formula that increases the effect the more users do this, while not allowing this effect to unduly escalate.
 
 This effect will work like this: 1/x^2*sum(r) where x is the number of muters/followers and sum(r) is the sum of all the reputations of the followers. This way after a fairly small number of followers or muters, the benefits drop rapidly to zero. This will stop users ganging up on each other, because this behaviour will have diminshing effect the larger it gets, and this would also stop the motivation to garner large numbers of followers for this specific benefit. This curve looks like this:
 
