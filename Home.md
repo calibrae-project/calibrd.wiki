@@ -78,7 +78,7 @@ This scheme increases liquidity of supply while constraining the rate of increas
 
 Rather than scratch around for ways to fund development, the method used by [Dash](https://en.wikipedia.org/wiki/Dash_(cryptocurrency)) will be used - 10% of new Juice will be allocated to the developers, via the @calibrae user account.
 
-10% will thus go to the developer team, 15% will go to Witness operators, and 75% will be allocated to the rewards pool.
+10% will thus go to the developer team, 20% will go to Witness operators, and 70% will be allocated to the rewards pool.
 
 ### New accounts
 
@@ -123,3 +123,7 @@ This effect will work like this: 1/x^2*sum(r) where x is the number of muters/fo
 ![](https://i.stack.imgur.com/VEbep.gif)
 
 This sum(r) factor includes the sum of the target of the follow/mute acts with the follow/muters. 
+
+Note that reputation scores in Steem are renormalised to the simple values shown in the interface. I believe they are logarithmic, so 25 rep score is 1/10th of the rep value of a 26 rep. For this reason, the power in the formula may need to be expanded to 3, 4, 5, 6, or maybe more, to account for the actual values, to make sure that it takes more than 20 or more mutes to send a user into Calibrae Jail.
+
+Calibrae Jail is an affectionate term for when a user's account drops their transaction number per day to 1. This socially driven ability to limit bandwidth is a powerful limiter of bad behaviour, and can make a bot or spammer account completely worthless to the abusive user.
