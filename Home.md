@@ -13,6 +13,8 @@
 - [Public Announcement & Discussion](#public-announcement--discussion)
 - [Changes compared to the original Steem architecture and ruleset](#changes-compared-to-the-original-steem-architecture-and-ruleset)
   - [Changes in Ledger](#changes-in-ledger)
+    - [Removal of Pegged Secondary Token](#removal-of-pegged-secondary-token)
+    - [Change in deposit instrument drawdown parameters](#change-in-deposit-instrument-drawdown-parameters)
   - [Changes in Consensus Rules](#changes-in-consensus-rules)
     - [New accounts](#new-accounts)
     - [Anti Abuse Measures](#anti-abuse-measures)
@@ -45,9 +47,29 @@ Ongoing reports of progress will be posted by the Steem user account [@calibrae]
 
 ## Changes in Ledger
 
+### Removal of Pegged Secondary Token
+
 Calibrae removes the pegged instrument called Steem Back Dollars completely. The underlying currency of Steem is called VESTS, and Vests has configurations for conversion rates that are based on the price feed set by Witnesses, and VESTS become known as JUICE in Calibrae.
 
-The denomination of the deposit/vote power instrument known as Steem Power, is also in JUICE, which will be called, simply STAKE. Stake has a different power down system, instead of prescribing an amount that divides over 13 weeks, it will be changed to simply converting 1% of existing STAKE to JUICE per day, at the time the drawdown is enabled. The drawdown will automatically disable again once the account drops to the level of stake specified as a full, paid for base account.
+The reason for this is that the benefit of Steem Backed Dollars is dubious, and without having a contrary IOU instrument to negate the credit token, it is very prone to logarithmic curve changes in price, distorting market effects on price.
+
+### Change in deposit instrument drawdown parameters
+
+The denomination of the deposit/vote power instrument known as Steem Power, is also in JUICE, which will be called, simply STAKE. Stake has a different power down system, instead of prescribing an amount that divides over 13 weeks, it will instead draw down 1% of the remaining Stake every day.
+
+This does mean that it is not possible to empty the account completely, at 365 days, there will still be ~2.5%. It will also stop at the point the account is at the initial stake size of a new account. The drawdown will proceed like this, assuming no new stake is added in rewards:
+
+1 - 0.99 ^ days = draw down amount
+
+- 7 days: 6.79% drawn down
+- 30 days: 26% drawn down
+- 90 days: (3 months): 58.52% drawn down
+- 132 days (6 months): 73.46% drawn down
+- 365 days: 97.44% drawn down
+- 497 days (18 months): 99.32% drawn down
+- 730 days (2 years): 99.93% drawn down
+
+This scheme increases liquidity of supply while constraining the rate of increase in liquidity possible in the whole network. This should smooth spikes in price from speculation through the actions of those who are invested in the platform not just for stake but its social utility as a forum.
 
 ## Changes in Consensus Rules
 
