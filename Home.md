@@ -16,6 +16,7 @@
     - [Removal of Pegged Secondary Token](#removal-of-pegged-secondary-token)
     - [Change in deposit instrument drawdown parameters](#change-in-deposit-instrument-drawdown-parameters)
   - [Changes in Consensus Rules](#changes-in-consensus-rules)
+    - [New token distribution](#new-token-distribution)
     - [New accounts](#new-accounts)
     - [Anti Abuse Measures](#anti-abuse-measures)
       - [Elimination of Stake Delegation](#elimination-of-stake-delegation)
@@ -72,6 +73,12 @@ This does mean that it is not possible to empty the account completely, at 365 d
 This scheme increases liquidity of supply while constraining the rate of increase in liquidity possible in the whole network. This should smooth spikes in price from speculation through the actions of those who are invested in the platform not just for stake but its social utility as a forum.
 
 ## Changes in Consensus Rules
+
+### New token distribution
+
+Rather than scratch around for ways to fund development, the method used by [Dash](https://en.wikipedia.org/wiki/Dash_(cryptocurrency)) will be used - 10% of new Juice will be allocated to the developers, via the @calibrae user account.
+
+10% will thus go to the developer team, 15% will go to Witness operators, and 75% will be allocated to the rewards pool.
 
 ### New accounts
 
