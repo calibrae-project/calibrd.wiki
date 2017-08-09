@@ -11,6 +11,7 @@
 - [Contents](#contents)
 - [What is Calibrae](#what-is-calibrae)
 - [Public Announcement & Discussion](#public-announcement--discussion)
+- [Changes compared to the original Steem architecture and ruleset](#changes-compared-to-the-original-steem-architecture-and-ruleset)
   - [Changes in Ledger](#changes-in-ledger)
   - [Changes in Consensus Rules](#changes-in-consensus-rules)
     - [New accounts](#new-accounts)
@@ -39,6 +40,8 @@ Calibrae was announced and the first fork was made on the 4th of August, 2017
 https://steemit.com/steem/@elfspice/the-steem-fork-begins-meet-steemit-reloaded
 
 Ongoing reports of progress will be posted by the Steem user account [@calibrae](https://steemit.com/@calibrae)
+
+# Changes compared to the original Steem architecture and ruleset
 
 ## Changes in Ledger
 
@@ -86,4 +89,8 @@ Over time this patterning will slow down the rate at which accounts can grow fro
 
 When a user mutes or follows another user, it creates a temporary boost or reduction in the reputation of the other account, by adding their reputation to the reputation of the other account, by a formula that increases the effect the more users do this.
 
-This effect will work like this: 1/x^2*sum(r) where x is the number of muters/followers and sum(r) is the sum of all the reputations of the followers. This way after a fairly small number of followers or muters, the benefits drop rapidly to zero. This will stop users ganging up on each other, because this behaviour will have diminshing effect the larger it gets, and this would also stop the motivation to garner large numbers of followers for this specific benefit.
+This effect will work like this: 1/x^2*sum(r) where x is the number of muters/followers and sum(r) is the sum of all the reputations of the followers. This way after a fairly small number of followers or muters, the benefits drop rapidly to zero. This will stop users ganging up on each other, because this behaviour will have diminshing effect the larger it gets, and this would also stop the motivation to garner large numbers of followers for this specific benefit. This curve looks like this:
+
+![](https://i.stack.imgur.com/VEbep.gif)
+
+This sum(r) factor includes the sum of the target of the follow/mute acts with the follow/muters. 
