@@ -22,7 +22,7 @@
       - [Elimination of Stake Delegation](#elimination-of-stake-delegation)
       - [Bandwidth Limitation](#bandwidth-limitation)
       - [Reputation Coefficient](#reputation-coefficient)
-      - [Mute and Follow Modulates Influence](#mute-and-follow-modulates-influence)
+      - [Mute and Follow Modulates Reputation](#mute-and-follow-modulates-reputation)
 
 <!-- /TOC -->
 
@@ -114,7 +114,7 @@ The reputation coefficient is formed by dividing the reputation of an account, b
 
 Over time this patterning will slow down the rate at which accounts can grow from close peers, of course, and create a sharp distribution towards the top. This will be mitigated by the effect of follow and mute.
 
-#### Mute and Follow Modulates Influence
+#### Mute and Follow Modulates Reputation
 
 When a user mutes or follows another user, it creates a temporary boost or reduction in the reputation of the other account, by adding their reputation to the reputation of the other account, by a formula that increases the effect the more users do this, while not allowing this effect to unduly escalate.
 
