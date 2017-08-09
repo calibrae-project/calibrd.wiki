@@ -16,6 +16,8 @@
     - [Removal of Pegged Secondary Token](#removal-of-pegged-secondary-token)
     - [Change in deposit instrument drawdown parameters](#change-in-deposit-instrument-drawdown-parameters)
   - [Changes in Consensus Rules](#changes-in-consensus-rules)
+    - [Rewards only in Stake](#rewards-only-in-stake)
+    - [Curation/Author rewards split 50/50, posts are self-votes, direct self votes are banned](#curationauthor-rewards-split-5050-posts-are-self-votes-direct-self-votes-are-banned)
     - [New token distribution](#new-token-distribution)
     - [New accounts](#new-accounts)
     - [Anti Abuse Measures](#anti-abuse-measures)
@@ -74,6 +76,14 @@ This scheme increases liquidity of supply while constraining the rate of increas
 
 ## Changes in Consensus Rules
 
+### Rewards only in Stake
+
+Instead of paying rewards out optionally in liquid form, causing a drain on the pool of funds invested in the platform, they can only be paid out in Stake, which can be drawn down at 1% per day, as described above.
+
+### Curation/Author rewards split 50/50, posts are self-votes, direct self votes are banned
+
+A very serious problem with Steem is that self-voting, because it allows users to boost their own reputation scores. The rewards were the visible issue, but many people had early on figured out they could artificially boost their reputation, which is quite absurd, because reputation is defined as what other people think of you.
+
 ### New token distribution
 
 Rather than scratch around for ways to fund development, the method used by [Dash](https://en.wikipedia.org/wiki/Dash_(cryptocurrency)) will be used - 10% of new Juice will be allocated to the developers, via the @calibrae user account.
@@ -96,15 +106,11 @@ The only possible uses of delegation are abusive, and delegation was added to St
 
 #### Bandwidth Limitation
 
-The primary mechanism of bandwidth limitation is based on setting a floor and ceiling for the number of transactions possible in a time period for an account. The floor is 1 transaction per 24 hours and the ceiling is 48.
+Steem has a bandwidth regulation system, which is mostly invisible to users, and consequently people are not really aware of how it works, nor do they see it. The bandwidth limit is mostly worthless, however, because it is only regulated by stake. The theory is that more money invested should mean more ability to fill the chain with content.
 
-By transaction, we mean anything that adds data to the blockchain, this includes posts, comments, up and down votes, follow and mute, transfers, power up, power down, change user profile data, change password.
+There is obviously a serious problem with this, because it does not follow that putting lots of money in makes it socially acceptable to spam. Spamming should lead to a loss of reputation, and thereby, a loss of reputation should reduce bandwidth.
 
-At zero reputation, an account is only able to make one transaction per day. Along a linear scale to maximum reputation, the ceiling rises to 48 transactions per day.
-
-The central axis of the allowance of transaction counts is the free account. The free account allows 12 transactions, and then from there until the top reputation, scales to 48. Because free accounts are most likely subjects for abuse by bot operators, it is not difficult for humans to downvote their posts, or mute their votes, until they fall to zero effective reputation, thus permitting humans to suppress non-human activity, as well as antisocial activity. 
-
-Conversely, the more well reputed an account becomes, the more activity it is allowed on the network. High reputation indicates esteem from the general userbase, so it follows that they should have more power to influence it.
+Thus, in Calibrae, in the alpha test, we will be examining bandwidth limitations very closely, discovering the range, median and mean levels of normal human bandwidth utilisation. There is no reason why there should be any ability to exceed this, on a social network. Steem's limitations are excessively generous, and this leads to exploitation for spamming the database, which increases the cost of the network, with activity which may be generally regarded by users as unacceptable, and so, in the following two sections we detail the mechanisms by which humans can function as turing testers, beyond establishing empirical parameters
 
 #### Reputation Coefficient
 
