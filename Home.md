@@ -34,7 +34,7 @@ Calibrae is a fork of Steem that is simplified, and will launch with a voluntary
 
 See the hashtag [#calibrae](https://steemit.com/created/calibrae) on steemit.com for more ongoing updates.
 
-  - Currency symbol JUICE
+  - Currency symbol KLBR
   - Deposit contract Stake
   - 10% APR inflation narrowing to 1% APR over 20 years.
 
@@ -110,7 +110,11 @@ Steem has a bandwidth regulation system, which is mostly invisible to users, and
 
 There is obviously a serious problem with this, because it does not follow that putting lots of money in makes it socially acceptable to spam. Spamming should lead to a loss of reputation, and thereby, a loss of reputation should reduce bandwidth.
 
-Thus, in Calibrae, in the alpha test, we will be examining bandwidth limitations very closely, discovering the range, median and mean levels of normal human bandwidth utilisation. There is no reason why there should be any ability to exceed this, on a social network. Steem's limitations are excessively generous, and this leads to exploitation for spamming the database, which increases the cost of the network, with activity which may be generally regarded by users as unacceptable, and so, in the following two sections we detail the mechanisms by which humans can function as turing testers, beyond establishing empirical parameters
+Thus, in Calibrae, in the alpha test, we will be examining bandwidth limitations very closely, discovering the range, median and mean levels of normal human bandwidth utilisation. There is no reason why there should be any ability to exceed this, on a social network. Steem's limitations are excessively generous, and this leads to exploitation for spamming the database, which increases the cost of the network, with activity which may be generally regarded by users as unacceptable, and so, in the following two sections we detail the mechanisms by which humans can function as turing testers, beyond establishing empirical parameters.
+
+![Steem Bandwidth Example](https://s28.postimg.org/or55qtjel/bandwidth.png)
+
+What possible way could a human being generate 32Mb of data to paste onto the blockchain?
 
 #### Reputation Coefficient
 
