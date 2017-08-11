@@ -114,7 +114,7 @@ Thus, in Calibrae, in the alpha test, we will be examining bandwidth limitations
 
 ![Steem Bandwidth Example](https://s28.postimg.org/or55qtjel/bandwidth.png)
 
-What possible way could a human being generate 32Mb of data to paste onto the blockchain?
+What possible way could a human being generate 32Mb of data to paste onto the blockchain? As an avid chatter (speaking as Loki), on IRC I used to put maybe 32kb of data a day out by typing. This was considered excessive by the other chatters. So the bandwidth allocation for a single user could not possibly be needing to be more than 64kb/day, or in other words, the allocation for such a small account as 1200 Steem Power, is at least 500x bigger than any human could possibly post. This is a clear vector for abuse by bots, and should not be permitted in a social network. It also clogs up the chain with empty content, contrary to the stated goal of promoting the discovery of quality content.
 
 #### Reputation Coefficient
 
