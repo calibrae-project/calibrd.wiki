@@ -70,7 +70,7 @@ This does mean that it is not possible to empty the account completely, at 365 d
 - 7 days: 6.79% drawn down
 - 30 days: 26% drawn down
 - 90 days: (3 months): 58.52% drawn down
-- 132 days (6 months): 73.46% drawn down
+- 182 days (6 months): 83.95% drawn down
 - 365 days: 97.44% drawn down
 - 497 days (18 months): 99.32% drawn down
 - 730 days (2 years): 99.93% drawn down
