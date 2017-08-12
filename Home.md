@@ -30,21 +30,24 @@
 
 # What is Calibrae
 
-Calibrae is a fork of Steem that is simplified, and will launch with a voluntary initial membership of Steem users who have indicated interest in being able to work with the platform once it goes live, based on a snapshot created on the 5th of August, 2017. SBD will be removed, simplifying the currency and witness operation, and many other changes are planned.
+Calibrae is a social network system built on a variant of Byzantine Fault Tolerance which uses peer review via election of Witness operators to implement defences against byzantine behaviour of actors within the system.
 
-See the hashtag [#calibrae](https://steemit.com/created/calibrae) on steemit.com for more ongoing updates.
+It implements a system of reputation modulation derived from Steem's system but altered to enable policing of byzantine social behaviour and by extension, the regulation of the Witness election.
 
-  - Currency symbol KLBR
-  - Deposit contract Stake
-  - 10% APR inflation narrowing to 1% APR over 20 years.
+The initial release is of a fork of Steem, but will be upgraded to run on a fork of [SporeDB](https://gitlab.com/SporeDB/sporedb), modified to enable leadership in the network based on user votes.
+
+- Currency symbol JUICE
+- Vote power deposit instrument called Stake with 1% per day drawdown of remaining balance
+- Incentivised voting for network operator leaders
+- 5% flat issuance rate of JUICE token starting with an initial preload of the rewards pool of 1024 Juice
+
+See the the [calibr.ae](http://calibr.ae) blog for ongoing updates on progress
 
 # Public Announcement & Discussion
 
 Calibrae was announced and the first fork was made on the 4th of August, 2017
 
 https://steemit.com/steem/@elfspice/the-steem-fork-begins-meet-steemit-reloaded
-
-Ongoing reports of progress will be posted by the Steem user account [@calibrae](https://steemit.com/@calibrae)
 
 # Changes compared to the original Steem architecture and ruleset
 
@@ -114,7 +117,7 @@ Thus, in Calibrae, in the alpha test, we will be examining bandwidth limitations
 
 ![Steem Bandwidth Example](https://s28.postimg.org/or55qtjel/bandwidth.png)
 
-What possible way could a human being generate 32Mb of data to paste onto the blockchain? As an avid chatter (speaking as Loki), on IRC I used to put maybe 32kb of data a day out by typing. This was considered excessive by the other chatters. So the bandwidth allocation for a single user could not possibly be needing to be more than 64kb/day, or in other words, the allocation for such a small account as 1200 Steem Power, is at least 500x bigger than any human could possibly post. This is a clear vector for abuse by bots, and should not be permitted in a social network. It also clogs up the chain with empty content, contrary to the stated goal of promoting the discovery of quality content.
+What possible way could a human being generate 32Mb of data to paste onto the blockchain? As an avid chatter (speaking as Loki), on IRC I used to put maybe 32kb of data a day out by typing. This was considered excessive by the other chatters. So the bandwidth allocation for a single user could not possibly be needing to be more than 256kb/day, based on the fact that this was consumed by 100 upvotes, which I also think is beyond 
 
 #### Reputation Coefficient
 
